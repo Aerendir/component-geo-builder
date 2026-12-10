@@ -53,8 +53,9 @@ final class HierarchyJsonType extends AbstractType
 
     private readonly PropertyAccessor $propertyAccessor;
 
-    public function __construct(private readonly HierarchyJsonReader $reader)
-    {
+    public function __construct(
+        private readonly HierarchyJsonReader $reader,
+    ) {
         $this->propertyAccessor = new PropertyAccessor();
     }
 

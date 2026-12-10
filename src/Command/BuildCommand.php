@@ -49,8 +49,10 @@ final class BuildCommand extends Command
     /** @var array $availableCountries The list of countries available on GeoNames */
     private array $availableCountries = [];
 
-    public function __construct(private readonly Client $client, private readonly string $dumpDir)
-    {
+    public function __construct(
+        private readonly Client $client,
+        private readonly string $dumpDir,
+    ) {
         $this->dumper  = new HierarchyJsonDumper();
 
         parent::__construct();

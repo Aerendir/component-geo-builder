@@ -21,9 +21,9 @@ use SerendipityHQ\Component\GeoBuilder\ReaderInterface;
  */
 final readonly class HierarchyJsonReader implements ReaderInterface
 {
-    public function __construct(private string $dataFolderPath)
-    {
-    }
+    public function __construct(
+        private string $dataFolderPath,
+    ) {}
 
     public function read(?string $country = null, ?string $admin1 = null, ?string $admin2 = null, ?string $admin3 = null, ?string $place = null): array
     {
